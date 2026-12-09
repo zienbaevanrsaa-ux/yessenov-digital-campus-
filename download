@@ -1,0 +1,5 @@
+.face-deps/
+.face-landmarks/
+.face-models/
+.venv/
+__pycache__/

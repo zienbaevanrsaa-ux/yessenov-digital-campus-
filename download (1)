@@ -1,0 +1,31 @@
+# Credentials and local configuration
+.env
+.env.*
+client_secret*.json
+client_secrets*.json
+credentials.json
+service-account*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Databases, exports and local face demo files
+*.sqlite*
+*.db
+*.db-*
+*.onnx
+*.task
+.face-deps/
+.face-landmarks/
+.face-models/
+backups/
+
+# Local tools and generated artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.zip
+*.bundle
